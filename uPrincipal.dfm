@@ -2,7 +2,7 @@ object frmPrincipal: TfrmPrincipal
   Left = 0
   Top = 0
   Caption = 'Simulador de Prova - Delphi'
-  ClientHeight = 536
+  ClientHeight = 622
   ClientWidth = 875
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
@@ -21,7 +21,6 @@ object frmPrincipal: TfrmPrincipal
     Align = alTop
     ParentBackground = False
     TabOrder = 0
-    ExplicitWidth = 900
     DesignSize = (
       875
       40)
@@ -55,14 +54,13 @@ object frmPrincipal: TfrmPrincipal
   end
   object pnlRodape: TPanel
     Left = 0
-    Top = 461
+    Top = 547
     Width = 875
     Height = 75
     Align = alBottom
     ParentBackground = False
     TabOrder = 2
-    ExplicitTop = 525
-    ExplicitWidth = 900
+    ExplicitTop = 461
     DesignSize = (
       875
       75)
@@ -104,7 +102,6 @@ object frmPrincipal: TfrmPrincipal
       Caption = 'Responder'
       TabOrder = 1
       OnClick = btnResponderClick
-      ExplicitLeft = 389
     end
     object btnProxima: TButton
       Left = 748
@@ -115,14 +112,13 @@ object frmPrincipal: TfrmPrincipal
       Caption = 'Pr'#243'xima'
       TabOrder = 2
       OnClick = btnProximaClick
-      ExplicitLeft = 800
     end
   end
   object mmExplicacao: TMemo
     Left = 0
-    Top = 327
+    Top = 344
     Width = 875
-    Height = 134
+    Height = 203
     Align = alBottom
     Color = clWhite
     ReadOnly = True
@@ -134,7 +130,7 @@ object frmPrincipal: TfrmPrincipal
     Left = 0
     Top = 161
     Width = 875
-    Height = 166
+    Height = 183
     Align = alClient
     Color = clBtnFace
     Font.Charset = DEFAULT_CHARSET
@@ -145,8 +141,6 @@ object frmPrincipal: TfrmPrincipal
     ParentColor = False
     ParentFont = False
     TabOrder = 4
-    ExplicitTop = 140
-    ExplicitWidth = 900
-    ExplicitHeight = 245
+    ExplicitHeight = 166
   end
 end

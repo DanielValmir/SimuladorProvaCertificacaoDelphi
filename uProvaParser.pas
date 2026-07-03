@@ -24,6 +24,13 @@ function CarregarQuestoes(const pArquivo: string): TArray<TQuestao>;
 
 implementation
 
+/// <summary>Normaliza quebras de linha (LF ou CRLF) para sLineBreak, evitando que TMemo perca linhas/indentação com LF isolado.</summary>
+function NormalizarQuebrasLinha(const pTexto: string): string;
+begin
+  Result := StringReplace(pTexto, sLineBreak, #10, [rfReplaceAll]);
+  Result := StringReplace(Result, #10, sLineBreak, [rfReplaceAll]);
+end;
+
 /// <summary>Abre uma conexão FireDAC somente-leitura para o arquivo SQLite informado.</summary>
 function AbrirConexao(const pArquivo: string): TFDConnection;
 begin
@@ -59,15 +66,15 @@ begin
       begin
         SetLength(lResultado, lIndice + 1);
         lResultado[lIndice].Numero := lQuestoes.FieldByName('numero').AsInteger;
-        lResultado[lIndice].Enunciado := '[EN] ' + lQuestoes.FieldByName('enunciado').AsString;
+        lResultado[lIndice].Enunciado := '[EN] ' + NormalizarQuebrasLinha(lQuestoes.FieldByName('enunciado').AsString);
 
         if not lQuestoes.FieldByName('pt').IsNull then
-          lResultado[lIndice].Enunciado := lResultado[lIndice].Enunciado + sLineBreak + sLineBreak + '[BR] ' + lQuestoes.FieldByName('pt').AsString;
+          lResultado[lIndice].Enunciado := lResultado[lIndice].Enunciado + sLineBreak + sLineBreak + '[BR] ' + NormalizarQuebrasLinha(lQuestoes.FieldByName('pt').AsString);
 
-        lResultado[lIndice].Explicacao := lQuestoes.FieldByName('explicacao').AsString;
+        lResultado[lIndice].Explicacao := NormalizarQuebrasLinha(lQuestoes.FieldByName('explicacao').AsString);
 
         if not lQuestoes.FieldByName('codigo').IsNull then
-          lResultado[lIndice].Explicacao := lResultado[lIndice].Explicacao + sLineBreak + sLineBreak + lQuestoes.FieldByName('codigo').AsString;
+          lResultado[lIndice].Explicacao := lResultado[lIndice].Explicacao + sLineBreak + sLineBreak + NormalizarQuebrasLinha(lQuestoes.FieldByName('codigo').AsString);
 
         lMapaIndices.Add(lResultado[lIndice].Numero, lIndice);
         Inc(lIndice);

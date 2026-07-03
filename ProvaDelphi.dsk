@@ -16,20 +16,20 @@ File_13=TSourceModule,'D:\DelphiClaudeExemple\Interface\uLog.pas',0,1,1,21,11,0,
 File_14=TSourceModule,'D:\DelphiClaudeExemple\Interface\SemInterface.pas',0,1,4,47,19,0,0,,
 
 [Modules]
-Module0=D:\DelphiProva\Exemplos\uProvaParser.pas
-Module1=D:\DelphiProva\Exemplos\uPrincipal.pas
+Module0=D:\DelphiProva\Exemplos\uPrincipal.pas
+Module1=D:\DelphiProva\Exemplos\uProvaParser.pas
 Count=2
 EditWindowCount=1
-
-[D:\DelphiProva\Exemplos\uProvaParser.pas]
-ModuleType=TSourceModule
 
 [D:\DelphiProva\Exemplos\uPrincipal.pas]
 ModuleType=TSourceModule
 
+[D:\DelphiProva\Exemplos\uProvaParser.pas]
+ModuleType=TSourceModule
+
 [EditWindow0]
 ViewCount=3
-CurrentEditView=D:\DelphiProva\Exemplos\uProvaParser.pas
+CurrentEditView=D:\DelphiProva\Exemplos\uPrincipal.pas
 View0=0
 View1=1
 View2=2
@@ -219,11 +219,16 @@ ClientWidth=1792
 ClientHeight=5145
 PixelsPerInch=96
 MonitorNum=0
-TBDockHeight=8992
+TBDockHeight=9012
 LRDockWidth=1792
 Dockable=1
 StayOnTop=0
 SplitPos=159
+
+[PropInspDesignerSelection]
+ArrangeBy=Name
+SelectedItem=Name,
+ExpandedItems=EditMargins=0,Font=0,LiveBindings=0,"LiveBindings Designer=0",Margins=0,StyleElements=0,Touch=0
 
 [frmDesignPreview]
 PercentageSizes=1
@@ -624,7 +629,7 @@ ClientWidth=1875
 ClientHeight=4545
 PixelsPerInch=96
 MonitorNum=0
-TBDockHeight=8992
+TBDockHeight=9012
 LRDockWidth=1875
 Dockable=1
 StayOnTop=0
@@ -650,7 +655,7 @@ ClientWidth=1792
 ClientHeight=3498
 PixelsPerInch=96
 MonitorNum=0
-TBDockHeight=8992
+TBDockHeight=9012
 LRDockWidth=1792
 Dockable=1
 StayOnTop=0
@@ -676,7 +681,7 @@ ClientWidth=1875
 ClientHeight=4099
 PixelsPerInch=96
 MonitorNum=0
-TBDockHeight=8992
+TBDockHeight=9012
 LRDockWidth=1875
 Dockable=1
 StayOnTop=0

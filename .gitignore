@@ -1,0 +1,9 @@
+GPATH
+GRTAGS
+GTAGS
+*.py
+*.~*
+*.local
+Win32/
+*.exe
+*.res
